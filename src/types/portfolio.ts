@@ -5,7 +5,7 @@ export interface Project {
   metrics?: string[]
   details: string[]
   whatIDid: string[]
-  repoUrl?: string
+  githubUrl?: string
   /** Kept in data but not rendered on the site. */
   hidden?: boolean
 }

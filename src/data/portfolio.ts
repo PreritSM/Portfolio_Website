@@ -16,8 +16,8 @@ export const avatarUrl =
 
 export const about = {
   paragraphs: [
-    "I'm an ML engineer who likes working at the point where models stop being academic and start being accountable. My work sits at that intersection: taking messy data, designing reliable pipelines, optimizing model behavior, and making sure the end system is something a team can actually run, trust, and improve over time.",
-    "I did not come into machine learning only from coursework. At GE Digital, I worked close to production systems where performance, upgrade safety, and data quality had direct operational consequences. That shaped how I think: not just about model accuracy, but about auditability, rollback safety, monitoring, infrastructure, and the engineering cost of every decision. You can see that same pattern across my projects from hardened wafer inspection pipelines and experiment tracking to CUDA kernel tuning and reinforcement-based LLM adaptation.",
+    "I'm an ML engineer who likes working at the point where models stop being academic and start being accountable. My work sits at that intersection: taking messy data, designing reliable pipelines, optimizing model behavior, and making sure the end system is something a team can actually run, trust, and improve over time. Increasingly, that includes agentic AI: LLM-driven agents and RAG systems that call tools, retrieve context, and make multi-step decisions, built with the same evaluation, guardrails, and observability I would expect from any production service.",
+    "I did not come into machine learning only from coursework. At GE Digital, I worked close to production systems where performance, upgrade safety, and data quality had direct operational consequences. That shaped how I think: not just about model accuracy, but about auditability, rollback safety, monitoring, infrastructure, and the engineering cost of every decision. You can see that same pattern across my projects from hardened wafer inspection pipelines and experiment tracking to CUDA kernel tuning, reinforcement-based LLM adaptation, and agentic RAG workflows.",
   ],
   keywords: [
     'Applied LLMs',
@@ -33,6 +33,7 @@ export const about = {
 export const projects: Project[] = [
   {
     slug: 'meltplan',
+    githubUrl: 'https://github.com/PreritSM/MeltPlan--AI-Scrap-Mix-Optimizer-for-SteelMaking',
     title: 'MeltPlan - AI Scrap-Mix Optimizer',
     status: 'Applied LLMs & Agentic AI',
     metrics: [
@@ -48,10 +49,10 @@ export const projects: Project[] = [
       'Formulated a chance-constrained SOCP optimizer (cvxpy) that minimizes material and energy cost while capping each heat’s spec-breach risk at 5%.',
       'Built a tool-calling re-planning agent with code-enforced guards and a deterministic fallback, served through a FastAPI + React approval workflow.',
     ],
-    repoUrl: 'https://github.com/PreritSM/MeltPlan--AI-Scrap-Mix-Optimizer-for-SteelMaking',
   },
   {
     slug: 'adaptive-rag',
+    githubUrl: 'https://github.com/PreritSM/Adaptive-Multi-Agent-RAG-System',
     title: 'Adaptive Multi-Agent RAG System',
     status: 'Applied LLMs & Agentic AI',
     metrics: ['0.89 · RAGAS faithfulness', '77% · fewer hallucinations'],
@@ -63,10 +64,10 @@ export const projects: Project[] = [
       'Reduced weak-context hallucinations by 77% by implementing cosine-similarity uncertainty scoring, threshold-based refusal, and claim-level self-correction loops.',
       'Benchmarked search and retrieval tools to validate uncertainty thresholds and retrieval strategy choices.',
     ],
-    repoUrl: 'https://github.com/PreritSM/Adaptive-Multi-Agent-RAG-System',
   },
   {
     slug: 'agentic-supply-chain-forecasting',
+    githubUrl: 'https://github.com/PreritSM/Autonomous-supply-chain-operations',
     title: 'Agentic Supply Chain Forecasting Pipeline',
     status: 'Applied LLMs & Agentic AI',
     metrics: ['92.4% · defect catch rate', '0.8% · false-quarantine rate'],
@@ -77,10 +78,10 @@ export const projects: Project[] = [
       'Achieved a 92.4% defect catch rate at a 0.8% false-quarantine rate and 0.584 WRMSSE forecast accuracy by engineering a self-correcting four-agent LangGraph pipeline.',
       'Orchestrated tool-based agent access via three custom MCP servers atop a dual-backend abstraction supporting dbt-modeled Postgres and Databricks DLT (Auto Loader over Unity Catalog).',
     ],
-    repoUrl: 'https://github.com/PreritSM/Autonomous-supply-chain-operations',
   },
   {
     slug: 'uav-obstacle-avoidance',
+    githubUrl: 'https://github.com/PreritSM/Monocular_Obstacle_Avoidance_System',
     title: 'Monocular Obstacle Avoidance For UAVs',
     status: 'Computer Vision & Autonomy',
     metrics: [
@@ -96,10 +97,10 @@ export const projects: Project[] = [
       'Sustained real-time perception at 10–15 Hz with ≤3% stale predictions by implementing frame buffering and latency-aware queue scheduling.',
       'Improved system resilience under network variability by tolerating up to 2% packet loss (functional up to 5%) and enabling auto-recovery within 300 ms.',
     ],
-    repoUrl: 'https://github.com/PreritSM/Monocular_Obstacle_Avoidance_System',
   },
   {
     slug: 'wafer-defect-mlops',
+    githubUrl: 'https://github.com/PreritSM/Wafer_Pulse',
     title: 'Wafer Defect Detection - MLOps',
     status: 'ML Systems & MLOps',
     metrics: ['60–80% · faster retraining'],
@@ -110,7 +111,6 @@ export const projects: Project[] = [
       'Accelerated retraining by 60–80% by versioning feature snapshots with DVC, automating GitHub Actions CI/CD, and launching on-demand EC2 training pipelines.',
       'Enabled auditable Pass/Fail classification by building automated validation checks, MLflow experiment tracking, and inference logging for drift monitoring.',
     ],
-    repoUrl: 'https://github.com/PreritSM/Wafer_Pulse',
   },
   {
     slug: 'llm-finetuning-grpo',
@@ -141,6 +141,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'vgg16-cuda',
+    githubUrl: 'https://github.com/Jainparas99/HPA_Project',
     title: 'VGG16 CUDA Kernels',
     status: 'GPU & Performance Engineering',
     metrics: [
@@ -155,10 +156,10 @@ export const projects: Project[] = [
       'Boosted model throughput by 2.5× and improved GPU utilization by 30% by redesigning kernels with shared-memory tiling and register optimization.',
       'Lowered memory latency by 15% by profiling with Nsight Compute and applying hierarchical tiling and im2col + cuBLAS strategies.',
     ],
-    repoUrl: 'https://github.com/Jainparas99/HPA_Project',
   },
   {
     slug: 'autonomous-vehicle-nav',
+    githubUrl: 'https://github.com/PreritSM/Carla_Autonomous_Driving',
     title: 'Autonomous Vehicle Navigation System',
     status: 'Computer Vision & Autonomy',
     metrics: ['~0.85 mAP@0.50 · multi-class detection'],
@@ -170,7 +171,6 @@ export const projects: Project[] = [
       'Enabled collision-free multi-lap navigation by integrating lane estimation, waypoint fallback, and distance-aware braking.',
       'Improved robustness under dense traffic by optimizing perception-control integration at real-time inference speeds.',
     ],
-    repoUrl: 'https://github.com/PreritSM/Carla_Autonomous_Driving',
   },
   {
     slug: 'person-reid',
@@ -320,4 +320,5 @@ export const skillGroups: SkillGroup[] = [
 
 export const email = 'mail2preritmittal@gmail.com'
 export const linkedin = 'https://www.linkedin.com/in/preritmittal/'
+export const github = 'https://github.com/PreritSM'
 export const tagline2 = 'Seeking Full Time opportunities'
