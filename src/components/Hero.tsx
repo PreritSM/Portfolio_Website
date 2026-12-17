@@ -68,12 +68,12 @@ export default function Hero() {
         initial={{ opacity: 0, y: -8 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.8 }}
-        className="group absolute bottom-8 left-1/2 z-10 -translate-x-1/2 flex flex-col items-center gap-2 text-text-dim transition-colors hover:text-text-h"
+        className="group absolute bottom-8 left-1/2 z-10 -translate-x-1/2 flex flex-col items-center gap-2 text-text-h/80 transition-colors hover:text-accent"
       >
-        <span className="scroll-mouse flex h-9 w-5.5 justify-center rounded-full border-2 border-current pt-1.5">
-          <span className="scroll-dot block h-1.5 w-1 rounded-full bg-current" />
+        <span className="scroll-mouse flex h-11 w-7 justify-center rounded-full border-2 border-current pt-2">
+          <span className="scroll-dot block h-2 w-1.5 rounded-full bg-accent" />
         </span>
-        <span className="text-[10px] font-mono uppercase tracking-[0.25em]">Scroll</span>
+        <span className="text-xs font-mono uppercase tracking-[0.25em]">Scroll</span>
       </motion.button>
     </section>
   )
