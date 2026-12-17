@@ -32,6 +32,25 @@ export const about = {
 
 export const projects: Project[] = [
   {
+    slug: 'meltplan',
+    title: 'MeltPlan - AI Scrap-Mix Optimizer',
+    status: 'Applied LLMs & Agentic AI',
+    metrics: [
+      '20,806 · real EAF heats',
+      '≤5% · spec-breach risk per heat',
+      '16% · lower Ni estimation error',
+    ],
+    details: [
+      'Built an end-to-end EAF scrap-mix planner on real plant data that keeps steel inside its residual-chemistry limits at the lowest cost, with an LLM agent that re-plans while humans approve.',
+    ],
+    whatIDid: [
+      'Estimated scrap-group compositions with Bayesian NNLS, bootstrap uncertainty and Kalman drift tracking, reaching 95–97% coverage on 90% intervals.',
+      'Formulated a chance-constrained SOCP optimizer (cvxpy) that minimizes material and energy cost while capping each heat’s spec-breach risk at 5%.',
+      'Built a tool-calling re-planning agent with code-enforced guards and a deterministic fallback, served through a FastAPI + React approval workflow.',
+    ],
+    repoUrl: 'https://github.com/PreritSM/MeltPlan--AI-Scrap-Mix-Optimizer-for-SteelMaking',
+  },
+  {
     slug: 'adaptive-rag',
     title: 'Adaptive Multi-Agent RAG System',
     status: 'Applied LLMs & Agentic AI',
@@ -44,6 +63,7 @@ export const projects: Project[] = [
       'Reduced weak-context hallucinations by 77% by implementing cosine-similarity uncertainty scoring, threshold-based refusal, and claim-level self-correction loops.',
       'Benchmarked search and retrieval tools to validate uncertainty thresholds and retrieval strategy choices.',
     ],
+    repoUrl: 'https://github.com/PreritSM/Adaptive-Multi-Agent-RAG-System',
   },
   {
     slug: 'agentic-supply-chain-forecasting',
@@ -57,6 +77,7 @@ export const projects: Project[] = [
       'Achieved a 92.4% defect catch rate at a 0.8% false-quarantine rate and 0.584 WRMSSE forecast accuracy by engineering a self-correcting four-agent LangGraph pipeline.',
       'Orchestrated tool-based agent access via three custom MCP servers atop a dual-backend abstraction supporting dbt-modeled Postgres and Databricks DLT (Auto Loader over Unity Catalog).',
     ],
+    repoUrl: 'https://github.com/PreritSM/Autonomous-supply-chain-operations',
   },
   {
     slug: 'uav-obstacle-avoidance',
@@ -75,6 +96,7 @@ export const projects: Project[] = [
       'Sustained real-time perception at 10–15 Hz with ≤3% stale predictions by implementing frame buffering and latency-aware queue scheduling.',
       'Improved system resilience under network variability by tolerating up to 2% packet loss (functional up to 5%) and enabling auto-recovery within 300 ms.',
     ],
+    repoUrl: 'https://github.com/PreritSM/Monocular_Obstacle_Avoidance_System',
   },
   {
     slug: 'wafer-defect-mlops',
@@ -88,6 +110,7 @@ export const projects: Project[] = [
       'Accelerated retraining by 60–80% by versioning feature snapshots with DVC, automating GitHub Actions CI/CD, and launching on-demand EC2 training pipelines.',
       'Enabled auditable Pass/Fail classification by building automated validation checks, MLflow experiment tracking, and inference logging for drift monitoring.',
     ],
+    repoUrl: 'https://github.com/PreritSM/Wafer_Pulse',
   },
   {
     slug: 'llm-finetuning-grpo',
@@ -132,6 +155,7 @@ export const projects: Project[] = [
       'Boosted model throughput by 2.5× and improved GPU utilization by 30% by redesigning kernels with shared-memory tiling and register optimization.',
       'Lowered memory latency by 15% by profiling with Nsight Compute and applying hierarchical tiling and im2col + cuBLAS strategies.',
     ],
+    repoUrl: 'https://github.com/Jainparas99/HPA_Project',
   },
   {
     slug: 'autonomous-vehicle-nav',
@@ -146,9 +170,11 @@ export const projects: Project[] = [
       'Enabled collision-free multi-lap navigation by integrating lane estimation, waypoint fallback, and distance-aware braking.',
       'Improved robustness under dense traffic by optimizing perception-control integration at real-time inference speeds.',
     ],
+    repoUrl: 'https://github.com/PreritSM/Carla_Autonomous_Driving',
   },
   {
     slug: 'person-reid',
+    hidden: true,
     title: 'Robust Person Re-Identification and Tracking',
     status: 'Computer Vision & Autonomy',
     details: [

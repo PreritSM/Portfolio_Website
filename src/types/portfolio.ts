@@ -5,6 +5,9 @@ export interface Project {
   metrics?: string[]
   details: string[]
   whatIDid: string[]
+  repoUrl?: string
+  /** Kept in data but not rendered on the site. */
+  hidden?: boolean
 }
 
 export interface FocusArea {

@@ -1,4 +1,6 @@
 import { motion } from 'framer-motion'
+import { ArrowRight } from 'lucide-react'
+import GithubIcon from './GithubIcon'
 import { focusAreas, projects } from '../data/portfolio'
 import { scrollToId } from '../utils/scrollToId'
 import { SectionBadge, SectionHeading } from './SectionHeader'
@@ -32,7 +34,7 @@ export default function Projects() {
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {projects.map((p, i) => (
+        {projects.filter((p) => !p.hidden).map((p, i) => (
           <motion.article
             key={p.slug}
             id={`project-${p.slug}`}
@@ -43,10 +45,28 @@ export default function Projects() {
             className="glass scroll-mt-24 rounded-2xl p-6 hover:border-accent/50 transition-colors"
           >
             <h3 className="text-lg font-semibold text-text-h">{p.title}</h3>
-            {p.status && (
-              <span className="mt-2 inline-block rounded-full border border-border bg-bg px-3 py-1 text-xs text-text-dim">
-                {p.status}
-              </span>
+            {(p.status || p.repoUrl) && (
+              <div className="mt-2 flex flex-wrap items-center gap-3">
+                {p.status && (
+                  <span className="inline-block rounded-full border border-border bg-bg px-3 py-1 text-xs text-text-dim">
+                    {p.status}
+                  </span>
+                )}
+                {p.repoUrl && (
+                  <a
+                    href={p.repoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${p.title} on GitHub`}
+                    title="View on GitHub"
+                    className="group inline-flex items-center gap-1.5 text-xs text-accent hover:underline"
+                  >
+                    <GithubIcon size={14} />
+                    GitHub
+                    <ArrowRight size={12} className="transition-transform group-hover:translate-x-0.5" />
+                  </a>
+                )}
+              </div>
             )}
 
             {p.metrics && p.metrics.length > 0 && (
